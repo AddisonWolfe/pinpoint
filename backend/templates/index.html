@@ -1,0 +1,19 @@
+{% load static %}
+{% load vite %}
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="{% static 'PinpointLogo-Small.png' %}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pinpoint</title>
+
+    {% vite_js "src/main.js" %}
+    {% vite_css "src/main.js" %}
+  </head>
+
+  <body>
+    <div id="app"></div>
+  </body>
+</html>

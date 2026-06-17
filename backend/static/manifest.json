@@ -1,0 +1,21 @@
+{
+  "src/assets/PinpointLogo.png": {
+    "file": "assets/PinpointLogo-b2c8a3b8.png",
+    "src": "src/assets/PinpointLogo.png"
+  },
+  "src/main.css": {
+    "file": "assets/main-10028662.css",
+    "src": "src/main.css"
+  },
+  "src/main.js": {
+    "assets": [
+      "assets/PinpointLogo-b2c8a3b8.png"
+    ],
+    "css": [
+      "assets/main-10028662.css"
+    ],
+    "file": "assets/main-00c2b0a4.js",
+    "isEntry": true,
+    "src": "src/main.js"
+  }
+}
